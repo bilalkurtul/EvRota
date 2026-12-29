@@ -1,0 +1,2 @@
+# EvRota
+Offline ESP32 smart-home output demo. It creates its own Wi-Fi AP and serves a local control page; no cloud/API. GPIO26 controls a logic output. Start with LED plus resistor. Change AP password in src/main.cpp. Connect to EvRota-ESP32 and browse to 192.168.4.1. LED: GPIO26 -> 220-1k resistor -> LED -> GND. For relay use a verified low-voltage driver; never power loads from a GPIO. Do not connect this prototype to mains. Physical upload was not tested.
